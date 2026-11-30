@@ -1,5 +1,5 @@
 {
-    "version": "0.6.17",
+    "version": "0.6.19",
     "description": "A continuous benchmarking tool that tracks benchmark results over time and catches performance regressions in CI.",
     "homepage": "https://bencher.dev",
     "license": {
@@ -11,12 +11,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/bencherdev/bencher/releases/download/v0.6.17/bencher-v0.6.17-windows-x86-64.exe#/bencher.exe",
-            "hash": "070bb081d06dc0172c5ea8a6d29b3a92675e6a8201417c7e9d54e03446ab2222"
+            "url": "https://gh-proxy.org/https://github.com/bencherdev/bencher/releases/download/v0.6.19/bencher-v0.6.19-windows-x86-64.exe#/bencher.exe",
+            "hash": "606dfd7c44ed3bc322333e4e3634d2ed0f68894621fcc1831187e1e362039e1c"
         },
         "arm64": {
-            "url": "https://gh-proxy.org/https://github.com/bencherdev/bencher/releases/download/v0.6.17/bencher-v0.6.17-windows-arm-64.exe#/bencher.exe",
-            "hash": "940d2dafea123f3fe7c1ce35c213f375e214f65b1c2690825b9ea8d268aeb15f"
+            "url": "https://gh-proxy.org/https://github.com/bencherdev/bencher/releases/download/v0.6.19/bencher-v0.6.19-windows-arm-64.exe#/bencher.exe",
+            "hash": "fb7a25d2e04948fa21d715abfb9ef373e6d3282411c7306c9918fc49d3ec6d20"
         }
     },
     "bin": "bencher.exe",
