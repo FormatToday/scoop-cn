@@ -1,23 +1,23 @@
 {
-    "version": "b777",
+    "version": "b779",
     "description": "Command-line tool for creating accurate optical disc dumps.",
     "homepage": "https://github.com/superg/redumper",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/superg/redumper/releases/download/b777/redumper-b777-windows-x64.zip",
-            "hash": "f654c95313a4ae96004053d724af33558bf1d449e3c5ab3f4446111f4d1af966",
-            "extract_dir": "redumper-b777-windows-x64\\bin"
+            "url": "https://gh-proxy.org/https://github.com/superg/redumper/releases/download/b779/redumper-b779-windows-x64.zip",
+            "hash": "30c6d4c474244036338f16df306db6b81d54c8b9add937b7d9c32a359d5d853f",
+            "extract_dir": "redumper-b779-windows-x64\\bin"
         },
         "32bit": {
-            "url": "https://gh-proxy.org/https://github.com/superg/redumper/releases/download/b777/redumper-b777-windows-x86.zip",
-            "hash": "b0bec43547e2d72c673934e52ff72805058620eebdbfbd0935f227bfdb2364eb",
-            "extract_dir": "redumper-b777-windows-x86\\bin"
+            "url": "https://gh-proxy.org/https://github.com/superg/redumper/releases/download/b779/redumper-b779-windows-x86.zip",
+            "hash": "55bd1420afb59c65f8493b74b422a628e1406f750dd428cc07c456ee93e186f6",
+            "extract_dir": "redumper-b779-windows-x86\\bin"
         },
         "arm64": {
-            "url": "https://gh-proxy.org/https://github.com/superg/redumper/releases/download/b777/redumper-b777-windows-arm64.zip",
-            "hash": "6b5dcd8a7a5be633ce59a780a482833a0d16fcd92147c7c0fde2639c13ff4727",
-            "extract_dir": "redumper-b777-windows-arm64\\bin"
+            "url": "https://gh-proxy.org/https://github.com/superg/redumper/releases/download/b779/redumper-b779-windows-arm64.zip",
+            "hash": "2990e6024a0671c73841c74c8efefae9e34b7e53c5feddd10afa4b66be921b67",
+            "extract_dir": "redumper-b779-windows-arm64\\bin"
         }
     },
     "bin": "redumper.exe",
